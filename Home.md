@@ -80,8 +80,8 @@ All collections are stored in `src/content` directory.
 
 ## 📖 Documentation
 
-- [Configuration](/wiki/configuration.md)
-- [Add Author to Authors Collection](/wiki/add-author-to-collection.md)
+- [Configuration](https://github.com/ferrarafer/filledstacks-astro-app/wiki/Configuration)
+- [Add Author to Authors Collection](https://github.com/ferrarafer/filledstacks-astro-app/wiki/)
 - [Add Snippet to Snippets Collection](/wiki/add-snippet-to-collection.md)
 - [Add Tutorial to Tutorials Collection](/wiki/add-tutorial-to-collection.md)
 
