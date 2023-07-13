@@ -1,12 +1,5 @@
 This article will explain how you can make some customizations easily in the config file.
 
-<details>
-<summary>Table of contents</summary>
-
-* [Configuring SITE](#configuring-site)
-* [Configuring logo or title](#configuring-logo-or-title)
-</details>
-
 ## Configuring SITE
 
 The important configurations lies in `src/config.ts` file. Within that file, you'll see the `SITE` object where you can specify your website's main configurations.
